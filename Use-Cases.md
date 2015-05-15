@@ -1,6 +1,6 @@
 # Use Cases:
 
-## 1. Extend your perf
+## 1. Build your own tracing tool(extend perf easily)
   Linux perf is great, but it combined all functionality into one binary, it's really hard to write your
   own perf binary, The only way to extend perf is upstream your feature into perf subcommand.
   (see perf subcommands: perf-kvm, perf-top, perf-timechart, perf-kmem)
