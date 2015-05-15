@@ -1,5 +1,5 @@
 1. trace sched:sched_switch event
-
+`
     local perf = require("perf")
     local ffi = require("ffi")
 
@@ -8,3 +8,4 @@
       local next_comm = ffi.string(e.raw.next_comm)
       print(prev_comm, "->", next_comm)
     end)
+`
