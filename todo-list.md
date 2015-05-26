@@ -1,7 +1,7 @@
-TODO list
+**TODO list**
 ---------
 
-shark:
+**shark:**
 - make install
 - kill bpf_helper.h runtime dependency
 - pcap for http/tcp/udp packet capture
@@ -14,7 +14,7 @@ shark:
 - ppt
 - website
 
-perf module:
+**perf module:**
 - kprobe/uprobe/pmu/ftrace
 - e.execname
 - userspace callchain
@@ -24,7 +24,7 @@ perf module:
   not possible now, perf clock is local clock
 
 
-sharkcloud visualization(sharkly.io):
+**sharkcloud visualization(sharkly.io):**
 - schedule timeline
 - sharkly.io dashboard
 - packet analysis in cloud
